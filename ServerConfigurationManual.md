@@ -70,7 +70,7 @@ Lastly, we configure the servlet and context listener. Just add some standard el
       <servlet-mapping>
         <servlet-name>dispatch</servlet-name>
         <!-- '/dispatch' is the default location that the client-side classes point at. -->
-        <url-pattern>/dispatch</servlet-name>
+        <url-pattern>/dispatch</url-pattern>
       </servlet-mapping>
     
       <listener>
